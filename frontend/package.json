@@ -1,0 +1,29 @@
+{
+  "name": "docuchat",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H localhost",
+    "build": "next build",
+    "start": "next start -H localhost",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.577.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.5.0",
+    "@radix-ui/react-slot": "^1.2.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/node": "^22",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4"
+  }
+}

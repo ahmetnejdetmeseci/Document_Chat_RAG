@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8,<10
+jupyterlab>=4,<5
+matplotlib>=3.9,<4
